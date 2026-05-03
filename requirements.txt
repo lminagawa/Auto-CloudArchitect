@@ -1,0 +1,4 @@
+streamlit>=1.32
+anthropic>=0.40
+diagrams>=0.23
+python-dotenv>=1.0
